@@ -87,9 +87,13 @@ pwsh -File 9.SRC/ScrawlReplacementMod/build.ps1
 感谢 GitHub 项目 [@jiegec/STS2RevertAnthony](https://github.com/jiegec/STS2RevertAnthony)
 提供的源码参考。
 
-## 开源地址
+## 仓库地址
 
 <https://github.com/Rim-World/STS2Mod-Replace-STS2-Scrawl-with-STS1>
 
-许可协议见 [LICENSE](LICENSE)（MIT）。创意工坊文案见 [description/潦草_中文.md](description/潦草_中文.md)
+## 许可
+
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
+
+创意工坊文案见 [description/潦草_中文.md](description/潦草_中文.md)
 与 [description/潦草_英文.md](description/潦草_英文.md)。
